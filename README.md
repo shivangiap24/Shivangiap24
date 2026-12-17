@@ -1,13 +1,13 @@
 Hi there, I'm Shivangi 👋
 
 ### 👩‍💻 About Me
-- 🎓 ECE Graduate | Aspiring Software Developer
-- 💻 Focused on: Python, Software Testing & Web Development
-- 🌱 Currently Building: Job Tracker Project in HTML/CSS/JS
+- 🎓 ECE Graduate | Aspiring Forward Deployed Engineer
+- 💻 Focused on: Python, AI Engineer 
+- 🌱 Currently Building: CareerOS - Job Tracker Project in HTML/CSS/JS
 - 📫 Let's Connect: [LinkedIn](https://www.linkedin.com/in/miss-s-8083b0451)
 
 ### 🛠️ Tech Stack
-Python | HTML | CSS | JavaScript | Manual Testing | Git & 【entity-GitHub¦canonical_name=GitHub】
+Python | SQL | LLM | CLOUD | SYSTEM DESIGN | Git & 【entity-GitHub¦canonical_name=GitHub】
 
 ### 🏆 Coding Profiles
 - [LeetCode](https://leetcode.com/u/Shivangi-dev/)
